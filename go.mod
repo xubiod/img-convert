@@ -21,10 +21,10 @@ require (
 	github.com/mokiat/goexr v0.1.0
 	github.com/nielsAD/gowarcraft3 v1.7.1
 	github.com/oov/psd v0.0.0-20260818185439-a5d50ec0acac
-	github.com/samuel/go-pcx v1.0.0
 	github.com/sugyan/ttygif v0.0.0-20160926114937-b539f0e7d1a9
 	github.com/xyproto/xpm v1.3.1
 	lelux.net/x v0.0.0-20241011111040-c09411c26dfb
+	samuelks.com/pcx v1.3.1
 	vimagination.zapto.org/limage v1.0.0
 )
 

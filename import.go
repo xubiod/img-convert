@@ -20,7 +20,6 @@ import (
 	"github.com/mokiat/goexr/exr"
 	"github.com/nielsAD/gowarcraft3/file/blp"
 	"github.com/oov/psd"
-	"github.com/samuel/go-pcx/pcx"
 	"github.com/sugyan/ttygif/image/xwd"
 	selfJfif "github.com/xubiod/img-convert/dedicated-decoder/jfif"
 	"golang.org/x/image/bmp"
@@ -28,6 +27,7 @@ import (
 	"golang.org/x/image/vp8l"
 	"lelux.net/x/image/qoi"
 	"lelux.net/x/image/webp"
+	"samuelks.com/pcx"
 	"vimagination.zapto.org/limage/xcf"
 
 	"github.com/gen2brain/jpegxl"
@@ -51,7 +51,7 @@ var ValidInputTypes = []string{
 	"pbm",      // github.com/jbuchbinder/gopnm
 	"pgm",      // github.com/jbuchbinder/gopnm
 	"ppm",      // github.com/jbuchbinder/gopnm
-	"pcx",      // github.com/samuel/go-pcx/pcx
+	"pcx",      // samuelks.com/pcx
 	"blp",      // github.com/nielsAD/gowarcraft3/file/blp
 	"exr",      // github.com/mokiat/goexr/exr
 	"megasd",   // github.com/bodgit/megasd/image

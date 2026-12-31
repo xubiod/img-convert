@@ -15,10 +15,10 @@ import (
 	"github.com/hhrutter/tiff"
 	pnm "github.com/jbuchbinder/gopnm"
 	"github.com/kevin-cantwell/dotmatrix"
-	"github.com/samuel/go-pcx/pcx"
 	"github.com/xyproto/xpm"
 	"golang.org/x/image/bmp"
 	"lelux.net/x/image/qoi"
+	"samuelks.com/pcx"
 	"vimagination.zapto.org/limage/xcf"
 
 	megaSD "github.com/bodgit/megasd/image"
@@ -43,7 +43,7 @@ var ValidOutputTypes = []string{
 	"pbm",    // github.com/jbuchbinder/gopnm
 	"pgm",    // github.com/jbuchbinder/gopnm
 	"ppm",    // github.com/jbuchbinder/gopnm
-	"pcx",    // github.com/samuel/go-pcx/pcx
+	"pcx",    // samuelks.com/pcx
 	"megasd", // github.com/bodgit/megasd/image
 	"qoi",    // lelux.net/x/image/qoi
 	"tga",    // github.com/blezek/tga
